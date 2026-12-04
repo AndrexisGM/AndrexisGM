@@ -1,16 +1,22 @@
 # Hi!
 
-Amogus
 
-[![metasploit_badge](https://img.shields.io/badge/metasploit-3047c7?style=for-the-badge&logo=metasploit&logoColor=white)](https://www.metasploit.com/)
 
-[![debian_badge](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)](https://www.debian.org/)
+### Cybersec
+-----------------
+[![metasploit_badge](https://img.shields.io/badge/metasploit-3047c7?style=for-the-badge&logo=metasploit&logoColor=white)](https://www.metasploit.com/)  
 
-[![kali_badge](https://img.shields.io/badge/kali-2779fd?style=for-the-badge&logo=kali-linux&logoColor=white&logoSize=auto)](https://www.kali.org/)
+Great for learning:
 
-[![vim_badge](https://img.shields.io/badge/Vim-008000?style=for-the-badge&logo=vim)](https://www.vim.org/)
+[![hackthebox_badge](https://img.shields.io/badge/Hackthebox-101927?style=for-the-badge&logo=hackthebox)](https://www.hackthebox.com/individuals/beginners)[![cylab_badge](https://img.shields.io/badge/CyLab-f07025?style=for-the-badge)](https://learn.cylabacademy.org/get-started)
 
-[![hackthebox_badge](https://img.shields.io/badge/Hackthebox-101927?style=for-the-badge&logo=hackthebox)](https://www.hackthebox.com/individuals/beginners)
+### My OSs
+-----------------------
+[![debian_badge](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)](https://www.debian.org/) [![kali_badge](https://img.shields.io/badge/kali-2779fd?style=for-the-badge&logo=kali-linux&logoColor=white&logoSize=auto)](https://www.kali.org/) [![windows_badge](https://img.shields.io/badge/windows-258ede?style=for-the-badge)](https://opensource.microsoft.com/) 
 
-<img src="img/upm.svg" width="200">
+
+### Education
+----------------
+<img src="img/upm.svg" width="200"><img src="img/facultad_upm.svg" width="150">
+<img src="img/ugent.png" width="200"><img src="img/facultad_ugent.png" width="150">
 
